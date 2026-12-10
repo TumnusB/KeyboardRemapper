@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "x2yryvlVpyM=",
+  "success": true,
+  "projectFilePath": "/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX.csproj",
+  "expectedPackageFiles": [
+    "/home/thomas/.nuget/packages/bepinex.core/6.0.0-be.789/bepinex.core.6.0.0-be.789.nupkg.sha512",
+    "/home/thomas/.nuget/packages/bepinex.net.common/6.0.0-be.789/bepinex.net.common.6.0.0-be.789.nupkg.sha512",
+    "/home/thomas/.nuget/packages/bepinex.net.coreclr/6.0.0-be.789/bepinex.net.coreclr.6.0.0-be.789.nupkg.sha512",
+    "/home/thomas/.nuget/packages/bepinex.preloader.core/6.0.0-be.789/bepinex.preloader.core.6.0.0-be.789.nupkg.sha512",
+    "/home/thomas/.nuget/packages/bepinex.resoniteplugininfoprops/3.0.0/bepinex.resoniteplugininfoprops.3.0.0.nupkg.sha512",
+    "/home/thomas/.nuget/packages/harmonyx/2.10.2/harmonyx.2.10.2.nupkg.sha512",
+    "/home/thomas/.nuget/packages/mono.cecil/0.11.4/mono.cecil.0.11.4.nupkg.sha512",
+    "/home/thomas/.nuget/packages/monomod.runtimedetour/22.7.31.1/monomod.runtimedetour.22.7.31.1.nupkg.sha512",
+    "/home/thomas/.nuget/packages/monomod.utils/22.7.31.1/monomod.utils.22.7.31.1.nupkg.sha512",
+    "/home/thomas/.nuget/packages/resonitemodding.bepinexresoniteshim/0.9.3/resonitemodding.bepinexresoniteshim.0.9.3.nupkg.sha512",
+    "/home/thomas/.nuget/packages/resonitemodding.bepisresonitewrapper/1.1.0/resonitemodding.bepisresonitewrapper.1.1.0.nupkg.sha512",
+    "/home/thomas/.nuget/packages/semanticversioning/2.0.2/semanticversioning.2.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,62 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "KeyboardRemapperBepInEX/1.0.0": {
+        "dependencies": {
+          "ResoniteModding.BepInExResoniteShim": "0.9.3",
+          "ResoniteModding.BepisResoniteWrapper": "1.1.0"
+        },
+        "runtime": {
+          "KeyboardRemapperBepInEX.dll": {}
+        }
+      },
+      "ResoniteModding.BepInExResoniteShim/0.9.3": {
+        "runtime": {
+          "lib/net10.0/BepInExResoniteShim.dll": {
+            "assemblyVersion": "0.9.3.0",
+            "fileVersion": "0.9.3.0",
+            "localPath": "BepInExResoniteShim.dll"
+          }
+        }
+      },
+      "ResoniteModding.BepisResoniteWrapper/1.1.0": {
+        "dependencies": {
+          "ResoniteModding.BepInExResoniteShim": "0.9.3"
+        },
+        "runtime": {
+          "lib/net11.0/BepisResoniteWrapper.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.0.0",
+            "localPath": "BepisResoniteWrapper.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "KeyboardRemapperBepInEX/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ResoniteModding.BepInExResoniteShim/0.9.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-D9Z3yZFrYFpX9VHKgs6LGuObrioPpqhH+nGBuP2/mywyj2eQDLiGcX9lebp6ek5ex6hfyH4yFzUgw+o5zlursA==",
+      "path": "resonitemodding.bepinexresoniteshim/0.9.3",
+      "hashPath": "resonitemodding.bepinexresoniteshim.0.9.3.nupkg.sha512"
+    },
+    "ResoniteModding.BepisResoniteWrapper/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-K2VWp31goU8DWwx+idMuDDvUuOaVgpjS3t/cDIyKC+Jh9EGVng68jucLmEdIsTh/yesfSrkLcoxlaaHMDVfZGA==",
+      "path": "resonitemodding.bepisresonitewrapper/1.1.0",
+      "hashPath": "resonitemodding.bepisresonitewrapper.1.1.0.nupkg.sha512"
+    }
+  }
+}

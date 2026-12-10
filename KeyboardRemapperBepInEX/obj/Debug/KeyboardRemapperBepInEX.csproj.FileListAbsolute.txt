@@ -1,0 +1,14 @@
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/bin/Debug/KeyboardRemapperBepInEX.deps.json
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/bin/Debug/KeyboardRemapperBepInEX.dll
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/bin/Debug/KeyboardRemapperBepInEX.pdb
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/KeyboardRemapperBepInEX.csproj.AssemblyReference.cache
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/PluginMetadata.cs
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/KeyboardRemapperBepInEX.GeneratedMSBuildEditorConfig.editorconfig
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/KeyboardRemapperBepInEX.AssemblyInfoInputs.cache
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/KeyboardRemapperBepInEX.AssemblyInfo.cs
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/KeyboardRemapperBepInEX.csproj.CoreCompileInputs.cache
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/KeyboardRemapperBepInEX.dll
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/refint/KeyboardRemapperBepInEX.dll
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/KeyboardRemapperBepInEX.pdb
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/ref/KeyboardRemapperBepInEX.dll
+/home/thomas/Repos/KeyboardRemapperBepInEX/KeyboardRemapperBepInEX/obj/Debug/Keyboard.21946EFB.Up2Date
